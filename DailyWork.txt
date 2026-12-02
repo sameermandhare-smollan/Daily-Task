@@ -1,4 +1,8 @@
 
 Date: 02 Dec 2026:
 1. Git hub setting or command understand  
+2. Handle the abbott project's issue
+3. Working on nudge retentions bugs
+4. Resolved tickets: SMARTDEV-1406, SMARTDEV-1320, SMARTDEV-1584
+
 
