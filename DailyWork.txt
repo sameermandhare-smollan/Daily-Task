@@ -1,8 +1,9 @@
 
-Date: 02 Dec 2026:
-1. Git hub setting or command understand  
-2. Handle the abbott project's issue
-3. Working on nudge retentions bugs
-4. Resolved tickets: SMARTDEV-1406, SMARTDEV-1320, SMARTDEV-1584
+Date: 03 Dec 2026:
+1. SMARTDEV-1595 · Nudge Retention - ImmediateSync not working for Nudge module, with all-modules flag or Nudge module-specific flag
+ 
+2. SMARTDEV-1146 · Tiger Direct Search Issue
+3. SMARTDEV-1406 · Abbott (Mobile)- Main Task and Subtask Status Mismatch at the 16th and 18th Stores
+4. SMARTDEV-1608 · In Insight report The date and time format is displayed differently on iOS compared to Android.
 
 
