@@ -1,8 +1,8 @@
 
-Date: 04 Dec 2026:
-1. Sprint end 
-2. SSL Pinning issue working 
-3. Team collaboration 
-4. SMART3 Sync module understanding 
+Date: 07 Dec 2026:
+1. Crashlytisc on ScreenStoreActivityLayoutOneActivity.checkForScoreLayout crash handle
+2. Nudge retention handle the open URL issue 
+3. Tiger brand product code display as per tiger requirement are done
+
 
 
