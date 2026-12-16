@@ -1,8 +1,6 @@
 
-Date: 08 Dec 2026:
-1. Town hall
-2. Tiger brand product edit quantity cursor focus issue
-3. Tiger brand enhancement development as flag wise discussion 
+Date: 16 Dec 2026:
+1. ANR ticket resolved Ticket No.: SMARTDEV-75
 
 
 
